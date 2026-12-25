@@ -1,0 +1,35 @@
+{
+  "metrics": {
+    "spike_threshold_gbp_mwh": 229.33851957400555,
+    "train_rows": 7056,
+    "test_rows": 1344,
+    "train_start": "2026-07-03 00:00:00+00:00",
+    "train_end": "2026-11-26 23:30:00+00:00",
+    "test_start": "2026-11-27 00:00:00+00:00",
+    "test_end": "2026-12-24 23:30:00+00:00",
+    "test_spike_rate": 0.11904761904761904,
+    "model_auc": 0.745555320945946,
+    "baseline_auc": 0.6153716216216216,
+    "model_pr_auc": 0.231814741891511,
+    "baseline_pr_auc": 0.16907203311011904,
+    "precision_at_0_5": 0.23983739837398374,
+    "recall_at_0_5": 0.36875,
+    "precision_top_10pct_flagged": 0.2462686567164179,
+    "price_mae_model": 51.99679330586109,
+    "price_mae_naive_last_week": 57.66405948504947,
+    "price_rmse_model": 67.84989776933,
+    "price_rmse_naive_last_week": 78.89090338459384
+  },
+  "charge_at": [
+    "Fri 02:30",
+    "Fri 03:30",
+    "Fri 04:00",
+    "Fri 04:30"
+  ],
+  "discharge_at": [
+    "Fri 16:30",
+    "Fri 17:00",
+    "Fri 17:30",
+    "Fri 18:00"
+  ]
+}
